@@ -1,4 +1,4 @@
-Welcome to the meteor-react-todo-app wiki!
+##Welcome to the meteor-react-todo-app wiki!
 
 first, you have to install dependencies : 
 
