@@ -6,4 +6,4 @@ first, you have to install dependencies :
 
 then launch meteor server:
 
-```meteor```
+``` meteor ```
